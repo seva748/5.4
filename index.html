@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css'>
+    <link rel="stylesheet" href="./tailwind.js">
+</head>
+<body class="bg-slate-100">
+    <header class=" py-[20px] px-[20px] shadow-md">
+        <div class="container flex items-center justify-between">
+            <h1 class="font-bolt text-[25px]">Countris</h1>
+            <div class="flex items-center gap-[20px]">
+                <button class="likeCl"><i class="fi fi-rr-heart"></i> </button>
+                <button class="saveCl"><i class="fi fi-rr-bookmark"></i></button>
+                <button><i class="fi fi-rr-dark-mode-alt"></i></button>
+                <button>Create <i class="fi fi-rr-magic-wand"></i></button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="py-[40px]">
+            <div class="container px-[20px]">
+                <div class="flex items-center justify-between">
+                    <input class="search-input border-[1px] w-[200px] py-[5px] px-[5px]" type="text" placeholder="Searching...">
+                    <select class=" country-select border-[1px] w-[200px] py-[5px] px-[5px]" >
+                        <option selected value="all">All</option>
+                    </select>
+                </div>
+                <ul class="country-list flex justify-between flex-wrap gap-[20px] mt-10 ">
+                </ul>
+            </div>
+        </section>
+    </main>
+    <script src="./countrie.js" defer></script>
+    <script src="./main.js" defer></script>
+</body>
+</html>
